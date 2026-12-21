@@ -200,7 +200,7 @@ def venv_patterns_app() -> Typer:
     def dummy(
         *,
         venv_patterns: cli.VENV_PATTERNS_CLI,
-        use_default_venv_patterns: cli.USE_DEFAULT_VENV_PATTERNS_CLI = True,  # ruff:ignore[unused-function-argument]
+        use_default_venv_patterns: cli.USE_DEFAULT_VENV_PATTERNS_CLI = True,  # ruff:ignore[unused-function-parameter]
     ) -> None:
         assert isinstance(venv_patterns, list)
         typer.echo(str(sorted(venv_patterns)))

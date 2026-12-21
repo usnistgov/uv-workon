@@ -78,7 +78,7 @@ repos:
       - id: pyproject-fmt
   # ** validate (schema-store)
   - repo: https://github.com/henryiii/validate-pyproject-schema-store
-    rev: "2026.12.06"
+    rev: "2026.12.15"
     hooks:
       - id: validate-pyproject
         name: validate-pyproject-schema-store
@@ -98,7 +98,7 @@ repos:
 
   # * Prettier
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: "v3.10.2"
+    rev: "v3.10.3"
     hooks:
       - id: prettier
         alias: markdownlint
@@ -123,7 +123,7 @@ repos:
 
   # * Linting
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: "v0.17.6"
+    rev: "v0.17.7"
     hooks:
       - id: ruff-check
         alias: ruff
@@ -161,7 +161,7 @@ repos:
           - "--custom-command=prek run pyproject2conda-project --all-files"
   # ** uv
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: "0.13.13"
+    rev: "0.13.15"
     hooks:
       - id: uv-lock
         alias: requirements

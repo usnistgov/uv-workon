@@ -4,7 +4,7 @@ Console script (:mod:`~uv_workon.cli`)
 """
 
 # pyright: reportUnknownMemberType=false
-# ruff:file-ignore[unused-function-argument]
+# ruff:file-ignore[unused-function-parameter]
 
 from __future__ import annotations
 
